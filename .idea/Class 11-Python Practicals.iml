@@ -4,8 +4,9 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~\OneDrive\Documents\PALAK\Python Practice - Palak\CLASS 11 PYTHON\Class 11-Python Practicals\.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~\OneDrive\Documents\PALAK\Python Practice - Palak\CLASS 11 PYTHON\Class 11-Python Practicals\.venv (2)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="module" module-name="class-11-python-practice" />
+    <orderEntry type="module" module-name="PythonProject" />
   </component>
 </module>
